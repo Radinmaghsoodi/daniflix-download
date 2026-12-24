@@ -9,7 +9,6 @@
 [![Version](https://img.shields.io/badge/Version-v1.0.0-8B5CF6?style=for-the-badge)](#)
 [![Platform](https://img.shields.io/badge/Platform-Android-3B82F6?style=for-the-badge)](#)
 [![Engine](https://img.shields.io/badge/Player-Media3%20ExoPlayer-0EA5E9?style=for-the-badge)](#)
-[![UI](https://img.shields.io/badge/UI-Jetpack%20Compose-10B981?style=for-the-badge)](#)
 
 <br/>
 
